@@ -2229,8 +2229,6 @@ window.GG_GAMES=[
 "id": "peak",
 "screenshot": {"src": "screens/peak.webp", "w": 674, "h": 447},
 "devices": ["pc"],
-"status": "issues",
-"note": "Game page loads, but game files are missing (Peak-Port repo is gone; CDN assets 404)",
 "title": "PEAK (web port)",
 "category": "Co-op",
 "url": "https://wasm.rip/files/peak/PEAK.html",
