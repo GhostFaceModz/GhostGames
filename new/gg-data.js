@@ -2329,8 +2329,6 @@ window.GG_GAMES=[
   ,{
 "id": "among-us",
 "devices": ["pc"],
-"status": "issues",
-"note": "Game page loads, but game files are missing (AmongUsPort repo is gone; CDN assets 404)",
 "title": "Among Us Web",
 "category": "Co-op",
 "url": "https://wasm.rip/files/amongus/latest/",
@@ -3581,8 +3579,6 @@ window.GG_GAMES=[
 "devices": [
 "pc"
 ],
-"status": "issues",
-"note": "Catalogue URL redirects to http://nzp.gay/ (HTTP 500); https://nzp.gay works",
 "title": "Nazi Zombies: Portable",
 "category": "Zombies",
 "url": "https://nzp-team.github.io/",
@@ -3623,7 +3619,8 @@ window.GG_GAMES=[
 "devices": [
 "pc"
 ],
-"status": "online",
+"status": "offline",
+"note": "Host origin timed out (Cloudflare 522 from outside checkers)",
 "title": "Sandbox City",
 "category": "Open World",
 "url": "https://sandboxcity.net/embed/game.html",
